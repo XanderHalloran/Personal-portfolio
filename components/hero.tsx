@@ -2,7 +2,7 @@ import AnimatedGridPattern from "@/components/ui/animated-grid-pattern";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { CircleArrowDown, Zap } from "lucide-react";
+import { CircleArrowDown, Sparkles } from "lucide-react";
 
 const Hero = () => {
   return (
@@ -18,22 +18,24 @@ const Hero = () => {
       />
       <div className="relative z-[1] text-center max-w-screen-md">
         <Badge className="rounded-full border-none">
-          <Zap className="fill-current" />
-          Fullstack Web Developer
+          <Sparkles className="fill-current" />
+          Data & AI Consultant
         </Badge>
         <h1 className="mt-6 text-4xl sm:text-5xl md:text-6xl font-bold !leading-[1.2] tracking-tight">
-          Building Scalable & Engaging Web Experiences
+          Transforming Data into Intelligent Solutions
         </h1>
         <p className="mt-6 text-[17px] md:text-lg">
-          Hey there! I&apos;m a John Doe, a Full Stack Developer who loves
-          building cool and scalable web experiences. From crafting beautiful
-          frontends to powering robust backends, I bring ideas to life with
-          clean code and great design. Let&apos;s create something amazing
-          together! 🚀
+          I help businesses unlock the power of their data through custom AI
+          solutions, machine learning models, and data-driven strategies. From
+          predictive analytics to intelligent automation, I build scalable
+          systems that drive real business value.
         </p>
         <div className="mt-12 flex items-center justify-center gap-4">
           <Button size="lg" className="rounded-full text-base">
-            See What I Do <CircleArrowDown className="ml-2 !h-5.5 !w-5.5" />
+            Explore My Work <CircleArrowDown className="ml-2 !h-5.5 !w-5.5" />
+          </Button>
+          <Button size="lg" variant="outline" className="rounded-full text-base">
+            Let&apos;s Work Together
           </Button>
         </div>
       </div>

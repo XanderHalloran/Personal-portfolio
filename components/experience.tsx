@@ -54,28 +54,28 @@ const ExperienceItem = ({
 const Experience = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "TechCorp Solutions",
-      period: "2021 - Present",
+      title: "Data & AI Consultant",
+      company: "Independent",
+      period: "2022 - Present",
       description:
-        "Led the development of enterprise-scale web applications, mentored junior developers, and implemented best practices for code quality and performance optimization.",
-      technologies: ["React", "Node.js", "TypeScript", "AWS", "MongoDB"],
+        "Building custom AI solutions for clients across various industries. Specialized in NLP, recommendation systems, and predictive analytics. Delivered end-to-end ML pipelines from data collection to model deployment.",
+      technologies: ["Python", "PyTorch", "LangChain", "AWS", "PostgreSQL", "FastAPI"],
     },
     {
-      title: "Full Stack Developer",
-      company: "Digital Innovations Inc",
-      period: "2019 - 2021",
+      title: "Machine Learning Engineer",
+      company: "Tech Innovators",
+      period: "2020 - 2022",
       description:
-        "Developed and maintained multiple client projects, implemented responsive designs, and integrated third-party APIs for enhanced functionality.",
-      technologies: ["React", "Express.js", "PostgreSQL", "Docker", "Redis"],
+        "Developed and deployed production ML models for customer segmentation and churn prediction. Built data pipelines processing millions of records daily. Improved model performance by 35% through feature engineering.",
+      technologies: ["Python", "TensorFlow", "Scikit-learn", "Docker", "Airflow", "BigQuery"],
     },
     {
-      title: "Frontend Developer",
-      company: "WebTech Studios",
-      period: "2018 - 2019",
+      title: "Data Analyst",
+      company: "DataDriven Solutions",
+      period: "2018 - 2020",
       description:
-        "Created responsive and interactive user interfaces, collaborated with designers, and optimized application performance.",
-      technologies: ["React", "JavaScript", "SASS", "Webpack", "Jest"],
+        "Created dashboards and analytics tools for business intelligence. Automated reporting processes and built ETL pipelines. Conducted A/B testing and statistical analysis to drive product decisions.",
+      technologies: ["Python", "SQL", "Tableau", "Pandas", "Spark", "dbt"],
     },
   ];
 

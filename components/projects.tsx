@@ -78,40 +78,40 @@ const ProjectCard = ({
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "Customer Churn Prediction System",
       description:
-        "A full-featured e-commerce platform with real-time inventory management, payment processing, and admin dashboard.",
+        "ML model that predicts customer churn with 89% accuracy. Built end-to-end pipeline from data preprocessing to model deployment with real-time predictions.",
       image: "/placeholder.svg",
-      technologies: ["Next.js", "TypeScript", "Stripe", "Prisma", "PostgreSQL"],
-      liveUrl: "https://ecommerce-demo.com",
-      githubUrl: "https://github.com/username/ecommerce",
+      technologies: ["Python", "Scikit-learn", "FastAPI", "Docker", "PostgreSQL"],
+      liveUrl: "https://churn-predictor-demo.com",
+      githubUrl: "https://github.com/username/churn-prediction",
     },
     {
-      title: "AI Task Manager",
+      title: "AI-Powered Document Processor",
       description:
-        "Smart task management app that uses AI to categorize, prioritize, and suggest optimal task scheduling.",
+        "Intelligent document analysis tool using NLP to extract key information, classify documents, and generate summaries automatically.",
       image: "/placeholder.svg",
-      technologies: ["React", "Python", "TensorFlow", "FastAPI", "MongoDB"],
-      liveUrl: "https://ai-taskmanager.com",
-      githubUrl: "https://github.com/username/ai-taskmanager",
+      technologies: ["Python", "LangChain", "OpenAI", "Streamlit", "MongoDB"],
+      liveUrl: "https://doc-processor-demo.com",
+      githubUrl: "https://github.com/username/doc-processor",
     },
     {
-      title: "Real-time Chat Application",
+      title: "Real-time Analytics Dashboard",
       description:
-        "Feature-rich chat application with real-time messaging, file sharing, and video calls.",
+        "Interactive data visualization platform processing millions of events daily. Features real-time metrics, custom alerts, and predictive insights.",
       image: "/placeholder.svg",
-      technologies: ["React", "Socket.io", "WebRTC", "Node.js", "Redis"],
-      liveUrl: "https://chatapp-demo.com",
-      githubUrl: "https://github.com/username/chat-app",
+      technologies: ["Python", "Plotly", "Apache Kafka", "Redis", "TimescaleDB"],
+      liveUrl: "https://analytics-dashboard-demo.com",
+      githubUrl: "https://github.com/username/analytics-dashboard",
     },
     {
-      title: "AI Image Generator",
+      title: "Recommendation Engine",
       description:
-        "An AI image generator that uses a model to generate images based on a prompt.",
+        "Collaborative filtering system for personalized product recommendations. Improved engagement by 45% through hybrid ML approach.",
       image: "/placeholder.svg",
-      technologies: ["React", "Next.js", "Tailwind CSS", "Shadcn UI"],
-      liveUrl: "https://ai-image-generator.com",
-      githubUrl: "https://github.com/username/ai-image-generator",
+      technologies: ["Python", "PyTorch", "FastAPI", "Redis", "Elasticsearch"],
+      liveUrl: "https://recommender-demo.com",
+      githubUrl: "https://github.com/username/recommendation-engine",
     },
   ];
 

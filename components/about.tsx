@@ -20,15 +20,15 @@ const About = () => {
             </Badge>
             <ProfileImage className="mt-3 mb-8 block md:hidden" />
             <h2 className="text-4xl font-bold mb-4 tracking-tight">
-              Passionate about creating impactful web experiences
+              Turning data into actionable insights and intelligent systems
             </h2>
             <p className="text-muted-foreground mb-6 text-justify">
-              With over 5 years of experience in full-stack development, I
-              specialize in building scalable web applications using modern
-              technologies. My expertise includes React, Node.js, and cloud
-              architecture. I&apos;m passionate about creating elegant solutions
-              to complex problems and sharing knowledge with the developer
-              community.
+              I specialize in building custom AI solutions and data pipelines that
+              solve real business problems. With expertise in machine learning,
+              natural language processing, and data engineering, I help companies
+              leverage their data assets to make smarter decisions. My work spans
+              predictive analytics, recommendation systems, automation, and
+              intelligent data processing at scale.
             </p>
             <div className="flex flex-wrap gap-4 justify-start">
               <Button className="rounded-full">

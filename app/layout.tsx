@@ -8,9 +8,9 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 export const metadata: Metadata = {
-  title: "Shadcn UI Portfolio",
+  title: "Data & AI Consultant | Your Name",
   description:
-    "A beautiful portfolio template built with Shadcn UI, Tailwind CSS 4, and Next.js 15",
+    "Data & AI consultant specializing in custom AI solutions, machine learning, and data engineering. Transform your data into intelligent systems that drive business value.",
 };
 
 export default function RootLayout({
