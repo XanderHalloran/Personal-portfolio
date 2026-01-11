@@ -78,40 +78,40 @@ const ProjectCard = ({
 const Projects = () => {
   const projects = [
     {
-      title: "E-Commerce Platform",
+      title: "AI Research Assistant",
       description:
-        "A full-featured e-commerce platform with real-time inventory management, payment processing, and admin dashboard.",
+        "An LLM-powered research tool that helps synthesize information from multiple sources, generate summaries, and identify key insights for strategic decision-making.",
       image: "/placeholder.svg",
-      technologies: ["Next.js", "TypeScript", "Stripe", "Prisma", "PostgreSQL"],
-      liveUrl: "https://ecommerce-demo.com",
-      githubUrl: "https://github.com/username/ecommerce",
+      technologies: ["Python", "LangChain", "OpenAI", "FastAPI", "React"],
+      liveUrl: "#",
+      githubUrl: "#",
     },
     {
-      title: "AI Task Manager",
+      title: "Document Intelligence Platform",
       description:
-        "Smart task management app that uses AI to categorize, prioritize, and suggest optimal task scheduling.",
+        "An enterprise tool for extracting structured data from unstructured documents using vision models and NLP, reducing manual processing time by 80%.",
       image: "/placeholder.svg",
-      technologies: ["React", "Python", "TensorFlow", "FastAPI", "MongoDB"],
-      liveUrl: "https://ai-taskmanager.com",
-      githubUrl: "https://github.com/username/ai-taskmanager",
+      technologies: ["Python", "GPT-4 Vision", "PostgreSQL", "Next.js", "AWS"],
+      liveUrl: "#",
+      githubUrl: "#",
     },
     {
-      title: "Real-time Chat Application",
+      title: "AI Readiness Assessment Tool",
       description:
-        "Feature-rich chat application with real-time messaging, file sharing, and video calls.",
+        "A diagnostic tool that helps organizations evaluate their AI maturity across data, infrastructure, talent, and governance dimensions.",
       image: "/placeholder.svg",
-      technologies: ["React", "Socket.io", "WebRTC", "Node.js", "Redis"],
-      liveUrl: "https://chatapp-demo.com",
-      githubUrl: "https://github.com/username/chat-app",
+      technologies: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
+      liveUrl: "#",
+      githubUrl: "#",
     },
     {
-      title: "AI Image Generator",
+      title: "Prompt Engineering Toolkit",
       description:
-        "An AI image generator that uses a model to generate images based on a prompt.",
+        "An open-source collection of prompt templates, evaluation frameworks, and best practices for building reliable LLM applications.",
       image: "/placeholder.svg",
-      technologies: ["React", "Next.js", "Tailwind CSS", "Shadcn UI"],
-      liveUrl: "https://ai-image-generator.com",
-      githubUrl: "https://github.com/username/ai-image-generator",
+      technologies: ["Python", "Jupyter", "LLM APIs", "Streamlit"],
+      liveUrl: "#",
+      githubUrl: "#",
     },
   ];
 
@@ -120,13 +120,13 @@ const Projects = () => {
       <div className="max-w-screen-md mx-auto">
         <div className="text-center mb-12">
           <Badge variant="secondary" className="mb-4">
-            Projects
+            Side Projects
           </Badge>
           <h2 className="text-4xl sm:text-5xl font-bold tracking-tight">
-            Featured Work
+            Things I&apos;ve Built
           </h2>
           <p className="text-muted-foreground mt-2 sm:mt-4 text-lg">
-            Showcasing some of my best projects and technical achievements
+            Exploring ideas through code and shipping useful tools
           </p>
         </div>
 

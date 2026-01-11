@@ -54,28 +54,28 @@ const ExperienceItem = ({
 const Experience = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "TechCorp Solutions",
-      period: "2021 - Present",
+      title: "Independent Technology & AI Consultant",
+      company: "Self-Employed",
+      period: "2023 - Present",
       description:
-        "Led the development of enterprise-scale web applications, mentored junior developers, and implemented best practices for code quality and performance optimization.",
-      technologies: ["React", "Node.js", "TypeScript", "AWS", "MongoDB"],
+        "Advising organizations on AI strategy, implementation, and digital transformation. Helping clients identify high-impact AI opportunities and build practical solutions.",
+      technologies: ["AI Strategy", "LLMs", "Python", "Cloud Architecture", "Data Strategy"],
     },
     {
-      title: "Full Stack Developer",
-      company: "Digital Innovations Inc",
-      period: "2019 - 2021",
+      title: "Senior Software Engineer",
+      company: "Tech Company",
+      period: "2020 - 2023",
       description:
-        "Developed and maintained multiple client projects, implemented responsive designs, and integrated third-party APIs for enhanced functionality.",
-      technologies: ["React", "Express.js", "PostgreSQL", "Docker", "Redis"],
+        "Led development of ML-powered features and data pipelines. Collaborated with product and data science teams to ship AI-driven products to millions of users.",
+      technologies: ["Python", "TypeScript", "Machine Learning", "AWS", "PostgreSQL"],
     },
     {
-      title: "Frontend Developer",
-      company: "WebTech Studios",
-      period: "2018 - 2019",
+      title: "Software Engineer",
+      company: "Startup",
+      period: "2018 - 2020",
       description:
-        "Created responsive and interactive user interfaces, collaborated with designers, and optimized application performance.",
-      technologies: ["React", "JavaScript", "SASS", "Webpack", "Jest"],
+        "Full-stack development with a focus on building scalable web applications and APIs. Early experience with data engineering and analytics infrastructure.",
+      technologies: ["React", "Node.js", "Python", "Docker", "GCP"],
     },
   ];
 

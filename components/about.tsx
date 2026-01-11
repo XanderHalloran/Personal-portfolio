@@ -20,15 +20,15 @@ const About = () => {
             </Badge>
             <ProfileImage className="mt-3 mb-8 block md:hidden" />
             <h2 className="text-4xl font-bold mb-4 tracking-tight">
-              Passionate about creating impactful web experiences
+              Helping organizations harness AI for real impact
             </h2>
             <p className="text-muted-foreground mb-6 text-justify">
-              With over 5 years of experience in full-stack development, I
-              specialize in building scalable web applications using modern
-              technologies. My expertise includes React, Node.js, and cloud
-              architecture. I&apos;m passionate about creating elegant solutions
-              to complex problems and sharing knowledge with the developer
-              community.
+              I&apos;m a technology consultant specializing in AI strategy and
+              implementation. With a background spanning software engineering,
+              data science, and business strategy, I help companies understand
+              where AI can create genuine value and how to implement it
+              effectively. I build side projects to explore new technologies,
+              and write about the intersection of AI, technology, and business.
             </p>
             <div className="flex flex-wrap gap-4 justify-start">
               <Button className="rounded-full">

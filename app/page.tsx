@@ -2,6 +2,7 @@ import About from "@/components/about";
 import Experience from "@/components/experience";
 import Hero from "@/components/hero";
 import Projects from "@/components/projects";
+import Writing from "@/components/writing";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <Hero />
       <About />
       <Experience />
+      <Writing />
       <Projects />
     </div>
   );
